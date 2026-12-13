@@ -1,0 +1,750 @@
+# ENGLISH AI PRO dictionary — set 2 (vocabulary of texts set 2). Format: lemma|pos|IPA|uzbek|russian|english. License: CC0.
+able|adj|ˈeɪbl|qodir, qila oladigan|способный|having the ability to do something
+be able to|phr|bi ˈeɪbl tə|qila olmoq|быть в состоянии, мочь|to have the ability to do something
+access|n|ˈækses|kirish, foydalanish imkoni|доступ|the right or opportunity to use something
+accident|n|ˈæksɪdənt|baxtsiz hodisa, avariya|авария, несчастный случай|an unexpected event that causes damage or injury
+accommodate|v|əˈkɒmədeɪt|sigʻdirmoq, joylashtirmoq|вмещать, размещать|to provide space or conditions for
+accomplished|adj|əˈkʌmplɪʃt|mohir, yetuk|опытный, искусный|very skilled
+accuse|v|əˈkjuːz|ayblamoq|обвинять|to say someone has done something wrong
+achievement|n|əˈtʃiːvmənt|yutuq|достижение|something done successfully with effort
+acknowledge|v|əkˈnɒlɪdʒ|tan olmoq|признавать|to accept that something is true
+act|n|ækt|harakat, xatti-harakat|акт, действие|a single action
+activate|v|ˈæktɪveɪt|faollashtirmoq|активировать|to make something start working
+activism|n|ˈæktɪvɪzəm|faollik, ijtimoiy harakat|активизм|action to achieve social or political change
+add|v|æd|qoʻshmoq|добавлять|to put something with something else
+address|v|əˈdres|hal qilishga kirishmoq|решать (проблему), заниматься|to deal with a problem
+adequate|adj|ˈædɪkwət|yetarli, munosib|достаточный, адекватный|enough or good enough
+admit|v|ədˈmɪt|tan olmoq|признавать|to agree that something bad is true
+adrenaline|n|əˈdrenəlɪn|adrenalin|адреналин|a hormone produced when you are excited or afraid
+advance|n|ədˈvɑːns|oldindan; taraqqiyot|заранее; прогресс|in advance: before the time
+in advance|phr|ɪn ədˈvɑːns|oldindan|заранее|before a particular time
+advertiser|n|ˈædvətaɪzə|reklama beruvchi|рекламодатель|a company that advertises
+advertising|n|ˈædvətaɪzɪŋ|reklama|реклама|telling people about products to sell them
+advice|n|ədˈvaɪs|maslahat|совет|an opinion about what someone should do
+adviser|n|ədˈvaɪzə|maslahatchi|консультант, советник|a person who gives advice
+advocate|v|ˈædvəkeɪt|yoqlamoq, targʻib qilmoq|выступать за, отстаивать|to publicly support an idea
+age|n|eɪdʒ|yosh; davr|возраст; эпоха|how old someone is; a period of history
+agree|v|əˈɡriː|rozi boʻlmoq, kelishmoq|соглашаться|to have the same opinion
+AI|n|ˌeɪ ˈaɪ|sunʼiy intellekt (SI)|искусственный интеллект (ИИ)|artificial intelligence
+air|n|eə|havo|воздух|the gases around the earth that we breathe
+algorithmic|adj|ˌælɡəˈrɪðmɪk|algoritmik|алгоритмический|using a set of computer rules
+all|det|ɔːl|hamma, barcha|все, весь|the whole number or amount
+allow|v|əˈlaʊ|ruxsat bermoq, imkon bermoq|позволять|to let someone do something
+already|adv|ɔːlˈredi|allaqachon|уже|before now
+ambiguity|n|ˌæmbɪˈɡjuːəti|noaniqlik, ikki maʼnolilik|двусмысленность|the possibility of more than one meaning
+amount|n|əˈmaʊnt|miqdor|количество|how much of something there is
+Amu Darya|phr|ˌæmuː ˈdɑːrjə|Amudaryo|Амударья|a major river in Central Asia
+animal|n|ˈænɪml|hayvon|животное|a living creature that is not a plant or human
+another|det|əˈnʌðə|boshqa; yana bir|другой; ещё один|one more; a different one
+one another|phr|wʌn əˈnʌðə|bir-birini|друг друга|each other
+antiquity|n|ænˈtɪkwəti|qadimiyat|античность, древность|ancient times
+anxiety|n|æŋˈzaɪəti|xavotir, tashvish|тревога|a feeling of worry
+any|det|ˈeni|har qanday; hech qanday|любой; какой-нибудь|one or some of something, no matter which
+anyone|pron|ˈeniwʌn|har kim; hech kim|кто-нибудь, любой|any person
+app|n|æp|ilova (dastur)|приложение|a program on a phone or computer
+appeal|v|əˈpiːl|murojaat qilmoq; yoqmoq|апеллировать, обращаться|to try to persuade by using something
+appointment|n|əˈpɔɪntmənt|qabulga yozilish, uchrashuv|запись (к врачу), встреча|an arranged meeting at a particular time
+make an appointment|phr|meɪk ən əˈpɔɪntmənt|qabulga yozilmoq|записаться на приём|to arrange a meeting with a doctor etc.
+approach|n|əˈprəʊtʃ|yondashuv|подход|a way of dealing with something
+Aral Sea|phr|ˌærəl ˈsiː|Orol dengizi|Аральское море|a shrinking lake between Uzbekistan and Kazakhstan
+arc|n|ɑːk|yoy|дуга|a curved line
+arguably|adv|ˈɑːɡjuəbli|aytish mumkinki|возможно, пожалуй|it can be argued that
+arise|v|əˈraɪz|paydo boʻlmoq, yuzaga kelmoq|возникать|to begin to exist
+Aristotle|n|ˈærɪstɒtl|Arastu (Aristotel)|Аристотель|an ancient Greek philosopher
+art|n|ɑːt|sanʼat|искусство|painting, music etc.; a skill
+artificial|adj|ˌɑːtɪˈfɪʃl|sunʼiy|искусственный|made by people, not natural
+artificial intelligence|phr|ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns|sunʼiy intellekt|искусственный интеллект|computer systems that can do tasks needing human intelligence
+assassinate|v|əˈsæsɪneɪt|suiqasd qilib oʻldirmoq|убивать (политического деятеля)|to murder an important person
+association|n|əˌsəʊsiˈeɪʃn|bogʻliqlik, assotsiatsiya|ассоциация|a connection in the mind
+astonishing|adj|əˈstɒnɪʃɪŋ|hayratlanarli|поразительный|very surprising
+astronomer|n|əˈstrɒnəmə|astronom, munajjim|астроном|a scientist who studies stars and planets
+atmosphere|n|ˈætməsfɪə|muhit, kayfiyat; atmosfera|атмосфера|the mood of a place; the air around the earth
+attend|v|əˈtend|qatnashmoq|посещать|to go to an event
+audience|n|ˈɔːdiəns|tinglovchilar, tomoshabinlar|аудитория, публика|the people who watch or listen
+automated|adj|ˈɔːtəmeɪtɪd|avtomatlashtirilgan|автоматизированный|done by machines
+autonomy|n|ɔːˈtɒnəmi|mustaqillik, avtonomiya|автономия, независимость|the freedom to make your own decisions
+autumn|n|ˈɔːtəm|kuz|осень|the season after summer
+awaken|v|əˈweɪkən|uygʻonmoq|пробуждаться|to wake up
+awareness|n|əˈweənəs|xabardorlik, anglash|осознание|knowing that something exists
+baffle|v|ˈbæfl|dovdiratmoq, hayron qoldirmoq|озадачивать|to confuse completely
+bakery|n|ˈbeɪkəri|novvoyxona|пекарня|a shop that makes and sells bread
+banana|n|bəˈnɑːnə|banan|банан|a long yellow fruit
+bank|n|bæŋk|bank|банк|an organisation that keeps money
+battery|n|ˈbætri|batareya, akkumulyator|батарея, аккумулятор|a device that provides electricity
+battlefield|n|ˈbætlfiːld|jang maydoni|поле боя|a place where a battle is fought
+Beg|n|beɡ|Beg (Ulugʻbek)|Бек (Улугбек)|part of the name Ulugh Beg
+begin|v|bɪˈɡɪn|boshlamoq, boshlanmoq|начинать(ся)|to start
+behavioural|adj|bɪˈheɪvjərəl|xulq-atvorga oid|поведенческий|connected with behaviour
+bench|n|bentʃ|oʻrindiq, skameyka|скамейка|a long seat for several people
+bicycle|n|ˈbaɪsɪkl|velosiped|велосипед|a vehicle with two wheels and pedals
+blood|n|blʌd|qon|кровь|the red liquid in the body
+blood pressure|phr|ˈblʌd preʃə|qon bosimi|кровяное давление|the force of blood in the blood vessels
+bold|adj|bəʊld|dadil, jasur|смелый|brave, confident
+bottle|n|ˈbɒtl|shisha, butilka|бутылка|a container for liquids
+brisk|adj|brɪsk|tez, shiddatli (yurish)|быстрый, энергичный|quick and energetic
+brother|n|ˈbrʌðə|aka, uka|брат|a male with the same parents
+burst|n|bɜːst|qisqa portlash, toʻsatdan koʻtarilish|вспышка, всплеск|a short sudden period of something
+business|n|ˈbɪznəs|biznes, korxona|бизнес, предприятие|a company; buying and selling
+café|n|ˈkæfeɪ|kafe|кафе|a small restaurant
+calibrate|v|ˈkælɪbreɪt|sozlamoq, moslashtirmoq|настраивать, калибровать|to adjust precisely
+calm|adj|kɑːm|xotirjam, sokin|спокойный|relaxed and not worried
+camera|n|ˈkæmrə|kamera, fotoapparat|камера, фотоаппарат|a device for taking photos
+can't|aux|kɑːnt|qila olmaydi|не может|cannot
+cannot|aux|ˈkænɒt|qila olmaydi|не может|can not
+capital|n|ˈkæpɪtl|poytaxt|столица|the main city of a country
+car|n|kɑː|mashina, avtomobil|машина, автомобиль|a road vehicle with four wheels
+career|n|kəˈrɪə|kasb, martaba|карьера|a job or series of jobs over a lifetime
+careful|adj|ˈkeəfl|ehtiyotkor, diqqatli|осторожный, внимательный|giving attention to avoid mistakes
+carrot|n|ˈkærət|sabzi|морковь|an orange root vegetable
+carry|v|ˈkæri|koʻtarib yurmoq, tashimoq|нести, носить|to hold and take something somewhere
+catalogue|n|ˈkætəlɒɡ|katalog, roʻyxat|каталог|a complete list of items
+cat|n|kæt|mushuk|кошка|a small furry animal kept as a pet
+rain cats and dogs|phr|reɪn ˌkæts ən ˈdɒɡz|chelaklab yogʻmoq|лить как из ведра|to rain very heavily
+cause|n|kɔːz|sabab|причина|what makes something happen
+cause|v|kɔːz|sabab boʻlmoq|вызывать, быть причиной|to make something happen
+celebrate|v|ˈselɪbreɪt|nishonlamoq|праздновать|to do something enjoyable for a special occasion
+celestial|adj|səˈlestiəl|samoviy|небесный|connected with the sky
+celestial body|phr|səˈlestiəl ˈbɒdi|osmon jismi|небесное тело|a star, planet or moon
+centre|n|ˈsentə|markaz|центр|the middle; a main place for an activity
+certain|adj|ˈsɜːtn|ishonchli; maʼlum bir|уверенный; определённый|sure; particular
+certainty|n|ˈsɜːtnti|ishonch, aniqlik|уверенность|being completely sure
+charge|n|tʃɑːdʒ|toʻlov, narx|плата|the price for a service
+free of charge|phr|friː əv ˈtʃɑːdʒ|bepul|бесплатно|costing nothing
+charisma|n|kəˈrɪzmə|jozibadorlik, xarizma|харизма|a strong personal attractiveness
+charismatic|adj|ˌkærɪzˈmætɪk|jozibali, xarizmatik|харизматичный|having charisma
+chemical|n|ˈkemɪkl|kimyoviy modda|химическое вещество|a substance made by chemistry
+cherished|adj|ˈtʃerɪʃt|qadrli, aziz|заветный, дорогой|loved and important
+chest|n|tʃest|koʻkrak|грудь, грудная клетка|the front of the body between the neck and stomach
+chicken|n|ˈtʃɪkɪn|tovuq (goʻshti)|курица|a farm bird; its meat
+choice|n|tʃɔɪs|tanlov|выбор|an act of choosing
+chronic|adj|ˈkrɒnɪk|surunkali|хронический|lasting a long time
+circumstance|n|ˈsɜːkəmstæns|vaziyat, holat|обстоятельство|a fact or condition affecting a situation
+circumvent|v|ˌsɜːkəmˈvent|chetlab oʻtmoq|обходить|to find a way around
+citizenship|n|ˈsɪtɪzənʃɪp|fuqarolik|гражданство, гражданственность|being a citizen and its duties
+civic|adj|ˈsɪvɪk|fuqarolik, jamoat|гражданский|connected with citizens and a town
+click|v|klɪk|bosmoq (sichqoncha)|нажимать, кликать|to press a mouse button or link
+clinic|n|ˈklɪnɪk|klinika, poliklinika|поликлиника, клиника|a place where people get medical help
+coffee|n|ˈkɒfi|qahva|кофе|a hot dark drink
+cold|n|kəʊld|shamollash|простуда|a common illness with a sore throat and runny nose
+cold|adj|kəʊld|sovuq|холодный|having a low temperature
+commission|v|kəˈmɪʃn|buyurtma bermoq, qurdirmoq|заказывать, поручать|to formally ask for something to be made
+commitment|n|kəˈmɪtmənt|majburiyat, sadoqat|обязательство|a promise or duty
+commodity|n|kəˈmɒdəti|tovar, qimmatli narsa|товар|something that can be bought and sold
+community|n|kəˈmjuːnəti|jamoa, hamjamiyat|сообщество, община|people living in one area or sharing interests
+comparable|adj|ˈkɒmpərəbl|oʻxshash, qiyoslanadigan|сопоставимый|similar
+compete|v|kəmˈpiːt|raqobatlashmoq|соревноваться, конкурировать|to try to be better than others
+concentration|n|ˌkɒnsnˈtreɪʃn|diqqatni jamlash|концентрация, сосредоточенность|the ability to focus
+concern|n|kənˈsɜːn|xavotir, tashvish|беспокойство|a worry
+concert|n|ˈkɒnsət|konsert|концерт|a performance of music
+condition|n|kənˈdɪʃn|sharoit, shart|условие|the situation in which something happens
+confident|adj|ˈkɒnfɪdənt|oʻziga ishongan|уверенный в себе|sure of your abilities
+congestion|n|kənˈdʒestʃən|tirbandlik|пробки, перегруженность|too much traffic
+connection|n|kəˈnekʃn|aloqa, bogʻlanish|связь|a link between people or things
+connotation|n|ˌkɒnəˈteɪʃn|qoʻshimcha maʼno, konnotatsiya|коннотация, оттенок значения|an idea suggested by a word
+consequence|n|ˈkɒnsɪkwəns|oqibat|последствие|a result of an action
+consider|v|kənˈsɪdə|koʻrib chiqmoq; hisoblamoq|рассматривать; считать|to think about; to believe
+considerable|adj|kənˈsɪdərəbl|katta, salmoqli|значительный|large in amount
+constructive|adj|kənˈstrʌktɪv|konstruktiv, foydali|конструктивный|helpful and positive
+contain|v|kənˈteɪn|oʻz ichiga olmoq|содержать|to have inside
+contend|v|kənˈtend|taʼkidlamoq|утверждать|to argue that something is true
+context|n|ˈkɒntekst|kontekst, vaziyat|контекст|the situation or words around something
+contrast|n|ˈkɒntrɑːst|farq, qarama-qarshilik|контраст|a clear difference
+by contrast|phr|baɪ ˈkɒntrɑːst|aksincha|напротив, в отличие от|showing a difference
+cope|v|kəʊp|uddalamoq, bardosh bermoq|справляться|to deal successfully with difficulty
+cortisol|n|ˈkɔːtɪsɒl|kortizol (gormon)|кортизол|a stress hormone
+cotton|n|ˈkɒtn|paxta|хлопок|a plant that produces soft white fibre
+counsel|v|ˈkaʊnsl|maslahat bermoq|советовать|to advise
+counter|v|ˈkaʊntə|eʼtiroz bildirmoq|возражать|to reply against an argument
+country|n|ˈkʌntri|mamlakat|страна|a nation with its own government
+criterion|n|kraɪˈtɪəriən|mezon|критерий|a standard for judging
+critic|n|ˈkrɪtɪk|tanqidchi|критик|a person who criticises
+crop|n|krɒp|ekin, hosil|урожай, культура|plants grown for food
+cut|v|kʌt|kesmoq, toʻgʻramoq|резать|to divide with a knife
+cycle|v|ˈsaɪkl|velosipedda yurmoq|ездить на велосипеде|to ride a bicycle
+dam|n|dæm|toʻgʻon|плотина|a wall built to hold back water
+damage|v|ˈdæmɪdʒ|zarar yetkazmoq|повреждать|to harm
+data|n|ˈdeɪtə|maʼlumotlar|данные|facts and numbers
+decade|n|ˈdekeɪd|oʻn yillik|десятилетие|ten years
+decide|v|dɪˈsaɪd|qaror qilmoq|решать|to make a choice
+defender|n|dɪˈfendə|himoyachi, tarafdor|защитник|a person who supports something
+defining|adj|dɪˈfaɪnɪŋ|hal qiluvchi, asosiy|определяющий|very important; typical
+degree|n|dɪˈɡriː|daraja (harorat)|градус|a unit for measuring temperature
+delegate|v|ˈdelɪɡeɪt|vakolat bermoq|делегировать|to give work to someone else
+deliberate|adj|dɪˈlɪbərət|ongli, puxta oʻylangan|обдуманный, намеренный|done on purpose and carefully
+democratic|adj|ˌdeməˈkrætɪk|demokratik|демократический|based on democracy
+deploy|v|dɪˈplɔɪ|qoʻllamoq, ishga solmoq|применять, использовать|to use for a purpose
+derive|v|dɪˈraɪv|olinmoq, kelib chiqmoq|происходить, заимствовать|to come from a source
+design|v|dɪˈzaɪn|loyihalamoq|проектировать|to plan how something will be made
+designer|n|dɪˈzaɪnə|dizayner|дизайнер|a person who designs things
+detail|n|ˈdiːteɪl|tafsilot; shaxsiy maʼlumot|деталь; личные данные|a small fact; personal information
+detect|v|dɪˈtekt|aniqlamoq|обнаруживать|to discover or notice
+develop|v|dɪˈveləp|rivojlantirmoq|развивать|to grow or make better
+device|n|dɪˈvaɪs|qurilma|устройство|a machine or tool
+die|v|daɪ|oʻlmoq; oʻchib qolmoq (batareya)|умирать; разряжаться|to stop living; to stop working
+digital|adj|ˈdɪdʒɪtl|raqamli|цифровой|using computer technology
+disagreement|n|ˌdɪsəˈɡriːmənt|kelishmovchilik|разногласие|a difference of opinion
+discredit|v|dɪsˈkredɪt|obroʻsizlantirmoq, rad etmoq|дискредитировать, опровергать|to make people stop believing
+disease|n|dɪˈziːz|kasallik|болезнь|an illness
+dish|n|dɪʃ|taom|блюдо|food prepared in a particular way
+displace|v|dɪsˈpleɪs|siqib chiqarmoq|вытеснять|to force out of a place
+distinction|n|dɪˈstɪŋkʃn|farq|различие|a difference between things
+distort|v|dɪˈstɔːt|buzib koʻrsatmoq|искажать|to change so it is no longer true
+diversion|n|daɪˈvɜːʃn|burish (oqimni)|отвод, отклонение|changing the direction of something
+doctor|n|ˈdɒktə|shifokor|врач|a person trained to treat sick people
+dog|n|dɒɡ|it|собака|an animal kept as a pet or for work
+dozen|n|ˈdʌzn|oʻnlab; oʻn ikki|дюжина; десятки|twelve; dozens = many
+dramatic|adj|drəˈmætɪk|keskin; taʼsirli|резкий; драматичный|sudden and great; exciting
+dramatically|adv|drəˈmætɪkli|keskin|резко|suddenly and greatly
+drought-resistant|adj|ˈdraʊt rɪzɪstənt|qurgʻoqchilikka chidamli|засухоустойчивый|able to live with little water
+dry|adj|draɪ|quruq|сухой|without water
+dust|n|dʌst|chang|пыль|very small pieces of dry dirt
+easy|adj|ˈiːzi|oson|лёгкий|not difficult
+economy|n|ɪˈkɒnəmi|iqtisodiyot|экономика|the system of money and trade
+effect|n|ɪˈfekt|taʼsir, natija|эффект, влияние|a change caused by something
+in effect|phr|ɪn ɪˈfekt|amalda|фактически|in fact
+effective|adj|ɪˈfektɪv|samarali|эффективный|producing the result wanted
+effectiveness|n|ɪˈfektɪvnəs|samaradorlik|эффективность|how well something works
+elicit|v|ɪˈlɪsɪt|chaqirmoq, yuzaga chiqarmoq|вызывать (реакцию)|to cause a reaction
+eloquence|n|ˈeləkwəns|notiqlik, soʻzamollik|красноречие|the skill of speaking well
+elusive|adj|ɪˈluːsɪv|tutqich bermas, aniqlash qiyin|неуловимый|hard to find or define
+embellish|v|ɪmˈbelɪʃ|boʻrttirmoq, bezamoq|приукрашивать|to add details to make more interesting
+emission|n|iˈmɪʃn|chiqindi (gaz)|выброс|gas sent into the air
+emotional|adj|ɪˈməʊʃənl|hissiy|эмоциональный|connected with feelings
+enable|v|ɪˈneɪbl|imkon bermoq|позволять, давать возможность|to make possible
+energy|n|ˈenədʒi|energiya, kuch|энергия|power; physical strength
+engagement|n|ɪnˈɡeɪdʒmənt|faollik, jalb qilinganlik|вовлечённость|involvement and interaction
+engineer|v|ˌendʒɪˈnɪə|puxta loyihalamoq|конструировать, проектировать|to design and build carefully
+enjoy|v|ɪnˈdʒɔɪ|zavqlanmoq, yoqtirmoq|наслаждаться, любить|to get pleasure from
+enormous|adj|ɪˈnɔːməs|ulkan|огромный|very large
+enough|adv|ɪˈnʌf|yetarli|достаточно|as much as needed
+equal|adj|ˈiːkwəl|teng|равный|the same in size or amount
+equally|adv|ˈiːkwəli|xuddi shunday, teng|в равной степени|to the same degree
+equinox|n|ˈiːkwɪnɒks|kecha-kunduz tengligi|равноденствие|when day and night are the same length
+equivalent|n|ɪˈkwɪvələnt|muqobil, ekvivalent|эквивалент|something with the same value or function
+erode|v|ɪˈrəʊd|asta-sekin yemirmoq|подрывать, разрушать|to gradually destroy
+eventually|adv|ɪˈventʃuəli|oxir-oqibat|в конце концов|in the end
+everyday|adj|ˈevrideɪ|kundalik|повседневный|normal; happening every day
+everywhere|adv|ˈevriweə|hamma joyda|везде|in all places
+exacerbate|v|ɪɡˈzæsəbeɪt|kuchaytirmoq (yomonni)|усугублять|to make a bad situation worse
+example|n|ɪɡˈzɑːmpl|misol|пример|something that shows what others are like
+for example|phr|fər ɪɡˈzɑːmpl|masalan|например|used to give an example
+expect|v|ɪkˈspekt|kutmoq|ожидать|to think something will happen
+experiment|n|ɪkˈsperɪmənt|tajriba|эксперимент|a scientific test
+expert|n|ˈekspɜːt|mutaxassis|эксперт|a person with special knowledge
+exploit|v|ɪkˈsplɔɪt|suiisteʼmol qilmoq, foydalanmoq|эксплуатировать, использовать|to use unfairly for your advantage
+expose|v|ɪkˈspəʊz|ochib qoʻymoq, duchor qilmoq|обнажать, подвергать|to uncover; to put in contact with
+expression|n|ɪkˈspreʃn|ibora|выражение|a group of words with a meaning
+extent|n|ɪkˈstent|daraja, miqyos|степень, мера|how large or important something is
+to what extent|phr|tə wɒt ɪkˈstent|qay darajada|в какой степени|how much
+eye|n|aɪ|koʻz|глаз|the part of the body used to see
+eyewitness|n|ˈaɪwɪtnəs|guvoh|очевидец|a person who saw an event
+fabricate|v|ˈfæbrɪkeɪt|toʻqib chiqarmoq|выдумывать, фабриковать|to invent something false
+facilitate|v|fəˈsɪlɪteɪt|osonlashtirmoq|облегчать, способствовать|to make easier
+fail|v|feɪl|muvaffaqiyatsizlikka uchramoq|терпеть неудачу|to not succeed
+failure|n|ˈfeɪljə|muvaffaqiyatsizlik|неудача|lack of success
+faithful|adj|ˈfeɪθfl|aniq, sodiq|точный, верный|accurate; loyal
+fall|v|fɔːl|yiqilmoq, tushmoq|падать|to drop down
+fall into ruin|phr|fɔːl ˈɪntə ˈruːɪn|vayronaga aylanmoq|приходить в упадок|to become destroyed over time
+father|n|ˈfɑːðə|ota|отец|a male parent
+fatigue|n|fəˈtiːɡ|charchoq|усталость|great tiredness
+fear|n|fɪə|qoʻrquv|страх|an unpleasant feeling of danger
+feature|n|ˈfiːtʃə|xususiyat, funksiya|функция, особенность|a typical part or quality
+feed|v|fiːd|oziqlantirmoq, suv bermoq|питать, кормить|to give food or supply
+feed|n|fiːd|lenta (yangiliklar)|лента (новостей)|a stream of posts on a website
+feedback|n|ˈfiːdbæk|fikr-mulohaza|обратная связь|comments about how well someone did
+festivity|n|feˈstɪvəti|bayram tadbiri|празднество|celebration
+fiction|n|ˈfɪkʃn|badiiy adabiyot, toʻqima|художественная литература, вымысел|stories about imaginary events
+science fiction|phr|ˌsaɪəns ˈfɪkʃn|ilmiy fantastika|научная фантастика|stories about the future and science
+field|n|fiːld|dala; soha|поле; область|an area of land; an area of work
+film|n|fɪlm|film, kino|фильм|a story shown as moving pictures
+filter|v|ˈfɪltə|saralamoq, filtrlamoq|фильтровать|to remove unwanted things
+finally|adv|ˈfaɪnəli|nihoyat; va nihoyat|наконец|at the end; lastly
+fish|v|fɪʃ|baliq ovlamoq|ловить рыбу|to catch fish
+flat|n|flæt|kvartira|квартира|a set of rooms on one floor
+flower|n|ˈflaʊə|gul|цветок|the coloured part of a plant
+follow|v|ˈfɒləʊ|ergashmoq, amal qilmoq|следовать|to go after; to obey
+foot|n|fʊt|oyoq; piyoda|нога, стопа|the part of the leg you stand on
+on foot|phr|ɒn ˈfʊt|piyoda|пешком|walking
+footage|n|ˈfʊtɪdʒ|video yozuv|видеозапись, кадры|film of an event
+foremost|adj|ˈfɔːməʊst|eng yetakchi|ведущий, передовой|the most important
+forever|adv|fərˈevə|abadiy|навсегда|for all time
+forty|num|ˈfɔːti|qirq|сорок|the number 40
+four|num|fɔː|toʻrt|четыре|the number 4
+fourth|adj|fɔːθ|toʻrtinchi|четвёртый|number 4 in a series
+fragile|adj|ˈfrædʒaɪl|moʻrt, nozik|хрупкий|easily broken
+fraud|n|frɔːd|firibgarlik|мошенничество|cheating to get money
+free|adj|friː|bepul; erkin|бесплатный; свободный|costing nothing; not controlled
+Friday|n|ˈfraɪdeɪ|juma|пятница|the day before Saturday
+fried|adj|fraɪd|qovurilgan|жареный|cooked in hot oil
+full|adj|fʊl|toʻla|полный|containing as much as possible
+full of|phr|ˈfʊl əv|... bilan toʻla|полный чего-то|containing a lot of
+functional|adj|ˈfʌŋkʃənl|vazifaviy, funksional|функциональный|having a practical use
+funny|adj|ˈfʌni|kulgili|смешной|making you laugh
+gather|v|ˈɡæðə|yigʻmoq, toʻplamoq|собирать|to collect
+generation|n|ˌdʒenəˈreɪʃn|avlod|поколение|people born around the same time
+give|v|ɡɪv|bermoq|давать|to hand something to someone
+glass|n|ɡlɑːs|shisha; stakan|стекло; стакан|a hard clear material; a drinking cup
+government|n|ˈɡʌvənmənt|hukumat|правительство|the group that rules a country
+grandfather|n|ˈɡrænfɑːðə|bobo|дедушка|the father of your parent
+grandmother|n|ˈɡrænmʌðə|buvi|бабушка|the mother of your parent
+grandparent|n|ˈɡrænpeərənt|bobo-buvi|бабушка или дедушка|a parent of your parent
+grandson|n|ˈɡrænsʌn|nevara (oʻgʻil)|внук|the son of your child
+grape|n|ɡreɪp|uzum|виноград|a small round fruit growing in bunches
+great|adj|ɡreɪt|ajoyib; katta|отличный; большой|very good; very large
+green|adj|ɡriːn|yashil; koʻkalamzor|зелёный|the colour of grass; with many trees
+group|n|ɡruːp|guruh|группа|a number of people together
+growth|n|ɡrəʊθ|oʻsish|рост|the process of increasing
+gym|n|dʒɪm|sport zali|спортзал|a place for physical exercise
+harmful|adj|ˈhɑːmfl|zararli|вредный|causing harm
+headache|n|ˈhedeɪk|bosh ogʻrigʻi|головная боль|a pain in the head
+health|n|helθ|sogʻliq|здоровье|the condition of the body
+healthy|adj|ˈhelθi|sogʻlom, foydali|здоровый, полезный|good for health; not ill
+heart|n|hɑːt|yurak|сердце|the organ that pumps blood
+high|adj|haɪ|baland, yuqori|высокий|far above; large in amount
+high-performing|adj|ˌhaɪ pəˈfɔːmɪŋ|yuqori natijali|высокоэффективный|achieving very good results
+highlight|v|ˈhaɪlaɪt|taʼkidlamoq|подчёркивать|to show that something is important
+his|det|hɪz|uning (erkak)|его|belonging to him
+historically|adv|hɪˈstɒrɪkli|tarixan|исторически|in the past
+hit|v|hɪt|urilmoq, urmoq|ударять|to touch with force
+holiday|n|ˈhɒlədeɪ|taʼtil, dam olish|отпуск, каникулы|time away from work or school
+honey|n|ˈhʌni|asal|мёд|sweet food made by bees
+hormone|n|ˈhɔːməʊn|gormon|гормон|a chemical in the body that controls processes
+hot|adj|hɒt|issiq|горячий, жаркий|very warm
+huge|adj|hjuːdʒ|ulkan|огромный|very big
+humanity|n|hjuːˈmænəti|insoniyat|человечество|all people
+human|n|ˈhjuːmən|inson|человек|a person
+humiliation|n|hjuːˌmɪliˈeɪʃn|tahqir, sharmandalik|унижение|a feeling of shame
+hungry|adj|ˈhʌŋɡri|och|голодный|wanting food
+idiom|n|ˈɪdiəm|ibora, frazeologizm|идиома|a phrase whose meaning differs from its words
+image|n|ˈɪmɪdʒ|tasvir, rasm|изображение|a picture
+imagine|v|ɪˈmædʒɪn|tasavvur qilmoq|представлять, воображать|to form a picture in your mind
+immediate|adj|ɪˈmiːdiət|darhol, bevosita|немедленный, непосредственный|happening now; nearest
+immunity|n|ɪˈmjuːnəti|immunitet|иммунитет|the body's ability to fight disease
+impaired|adj|ɪmˈpeəd|zaiflashgan, buzilgan|нарушенный|damaged or weakened
+implication|n|ˌɪmplɪˈkeɪʃn|oqibat, taʼsir|последствие, значение|a possible effect
+importance|n|ɪmˈpɔːtns|ahamiyat|важность|the quality of being important
+inbox|n|ˈɪnbɒks|kiruvchi xatlar|входящие|where new emails arrive
+incredibly|adv|ɪnˈkredəbli|nihoyatda|невероятно|extremely
+individual|n|ˌɪndɪˈvɪdʒuəl|shaxs, inson|индивид, человек|one person
+inequality|n|ˌɪnɪˈkwɒləti|tengsizlik|неравенство|an unfair difference
+infinite|adj|ˈɪnfɪnət|cheksiz|бесконечный|without limits
+influential|adj|ˌɪnfluˈenʃl|taʼsirli, nufuzli|влиятельный|having great influence
+inherently|adv|ɪnˈherəntli|oʻz tabiatiga koʻra|по своей природе|as a basic quality
+innate|adj|ɪˈneɪt|tugʻma|врождённый|existing from birth
+inquiry|n|ɪnˈkwaɪəri|tadqiqot, izlanish|исследование|the process of studying
+inside|adv|ˌɪnˈsaɪd|ichkarida|внутри|in a building
+insist|v|ɪnˈsɪst|qatʼiy turib olmoq|настаивать|to say firmly
+instrument|n|ˈɪnstrəmənt|asbob, cholgʻu|инструмент, прибор|a tool or device
+insufficient|adj|ˌɪnsəˈfɪʃnt|yetarli emas|недостаточный|not enough
+intact|adj|ɪnˈtækt|butun, shikastlanmagan|нетронутый, целый|not damaged
+intangible|adj|ɪnˈtændʒəbl|nomoddiy|нематериальный|not physical
+intelligence|n|ɪnˈtelɪdʒəns|aql, intellekt|интеллект|the ability to learn and understand
+interest|n|ˈɪntrəst|qiziqish|интерес|a wish to know or do something
+intermittent|adj|ˌɪntəˈmɪtənt|vaqti-vaqti bilan|прерывистый, периодический|stopping and starting
+international|adj|ˌɪntəˈnæʃnəl|xalqaro|международный|between countries
+internet|n|ˈɪntənet|internet|интернет|the global computer network
+internship|n|ˈɪntɜːnʃɪp|amaliyot (ishda)|стажировка|a period of work experience
+intervention|n|ˌɪntəˈvenʃn|aralashuv, chora|вмешательство, мера|an action to improve a situation
+invite|v|ɪnˈvaɪt|taklif qilmoq|приглашать|to ask someone to come
+Iran|n|ɪˈrɑːn|Eron|Иран|a country in Western Asia
+irony|n|ˈaɪrəni|kinoya|ирония|saying the opposite of what you mean
+irrigate|v|ˈɪrɪɡeɪt|sugʻormoq|орошать|to supply land with water
+its|det|ɪts|uning (narsa)|его, её (о предмете)|belonging to it
+join|v|dʒɔɪn|aʼzo boʻlmoq, qoʻshilmoq|вступать, присоединяться|to become a member
+joke|n|dʒəʊk|hazil, latifa|шутка|something said to make people laugh
+judgement|n|ˈdʒʌdʒmənt|mulohaza, hukm|суждение|the ability to make good decisions
+juice|n|dʒuːs|sharbat|сок|liquid from fruit
+just|adv|dʒʌst|xuddi; faqat|как раз; только|exactly; only
+know|v|nəʊ|bilmoq|знать|to have information
+labour|n|ˈleɪbə|mehnat|труд|work
+labour market|phr|ˈleɪbə ˌmɑːkɪt|mehnat bozori|рынок труда|the supply of and demand for workers
+lake|n|leɪk|koʻl|озеро|a large area of water with land around it
+large|adj|lɑːdʒ|katta|большой|big
+Latin|n|ˈlætɪn|lotin tili|латынь|the language of ancient Rome
+leader|n|ˈliːdə|rahbar, yetakchi|лидер, руководитель|a person who leads
+leadership|n|ˈliːdəʃɪp|yetakchilik|лидерство|the ability to lead
+legal|adj|ˈliːɡl|huquqiy|правовой, юридический|connected with the law
+legitimate|adj|lɪˈdʒɪtɪmət|qonuniy, asosli|законный, обоснованный|fair and acceptable
+lemon|n|ˈlemən|limon|лимон|a yellow sour fruit
+letter|n|ˈletə|harf; xat|буква; письмо|a sign in writing; a written message
+lifelong|adj|ˈlaɪflɒŋ|umrbod|пожизненный|lasting all your life
+light|n|laɪt|chiroq; yorugʻlik|свет, лампа|a lamp; brightness
+limited|adj|ˈlɪmɪtɪd|cheklangan|ограниченный|not much
+listener|n|ˈlɪsənə|tinglovchi|слушатель|a person who listens
+literacy|n|ˈlɪtərəsi|savodxonlik|грамотность|the ability to read and write
+literal|adj|ˈlɪtərəl|soʻzma-soʻz|буквальный|exact, word for word
+little|adj|ˈlɪtl|kichik; oz|маленький; мало|small; not much
+live|v|lɪv|yashamoq|жить|to have your home somewhere; to be alive
+liveability|n|ˌlɪvəˈbɪləti|yashash uchun qulaylik|пригодность для жизни|how pleasant a place is to live in
+local|adj|ˈləʊkl|mahalliy|местный|of a particular area
+lose|v|luːz|yoʻqotmoq|терять|to no longer have
+love|v|lʌv|sevmoq|любить|to like very much
+lunch|n|lʌntʃ|tushlik|обед|the meal in the middle of the day
+machine|n|məˈʃiːn|mashina, mexanizm|машина, механизм|a piece of equipment
+machine translation|phr|məˌʃiːn trænzˈleɪʃn|mashina tarjimasi|машинный перевод|translation by computer
+magazine|n|ˌmæɡəˈziːn|jurnal|журнал|a regular paper publication with pictures
+main|adj|meɪn|asosiy|главный|most important
+map|v|mæp|mos kelmoq; xaritalamoq|соответствовать; наносить на карту|to match; to make a map of
+March|n|mɑːtʃ|mart|март|the third month
+mark|n|mɑːk|baho; belgi|оценка; отметка|a grade; a sign
+mark|v|mɑːk|belgilamoq|отмечать|to show; to celebrate
+match|v|mætʃ|mos kelmoq|соответствовать|to be suitable for
+mathematician|n|ˌmæθəməˈtɪʃn|matematik|математик|an expert in maths
+matter|v|ˈmætə|ahamiyatga ega boʻlmoq|иметь значение|to be important
+maximise|v|ˈmæksɪmaɪz|maksimal darajaga yetkazmoq|максимизировать|to make as large as possible
+measure|v|ˈmeʒə|oʻlchamoq|измерять|to find the size or amount
+media|n|ˈmiːdiə|ommaviy axborot vositalari|СМИ, медиа|TV, newspapers, internet
+social media|phr|ˌsəʊʃl ˈmiːdiə|ijtimoiy tarmoqlar|социальные сети|websites for sharing with others
+medical|adj|ˈmedɪkl|tibbiy|медицинский|connected with medicine
+medicine|n|ˈmedsn|dori; tibbiyot|лекарство; медицина|a substance to treat illness
+meet|v|miːt|uchrashmoq|встречать(ся)|to come together with someone
+member|n|ˈmembə|aʼzo|член, участник|a person in a group
+memorise|v|ˈmeməraɪz|yodlamoq|заучивать|to learn by heart
+meridian|n|məˈrɪdiən|meridian|меридиан|an imaginary north–south line
+metaphor|n|ˈmetəfə|metafora, majoz|метафора|a word used to describe something else
+meticulously|adv|məˈtɪkjələsli|sinchkovlik bilan|тщательно|with great care
+metro|n|ˈmetrəʊ|metro|метро|an underground railway
+microtargeting|n|ˈmaɪkrəʊtɑːɡɪtɪŋ|mikronishonlash|микротаргетинг|targeting small groups with tailored messages
+middle|n|ˈmɪdl|oʻrta|середина|the centre
+might|aux|maɪt|-ishi mumkin|может, мог бы|used for possibility
+million|num|ˈmɪljən|million|миллион|1,000,000
+mindfulness|n|ˈmaɪndflnəs|ongli xotirjamlik (mindfulness)|осознанность|calm attention to the present moment
+mismanage|v|ˌmɪsˈmænɪdʒ|notoʻgʻri boshqarmoq|плохо управлять|to manage badly
+mobilise|v|ˈməʊbəlaɪz|safarbar qilmoq|мобилизовать|to bring together for action
+moment|n|ˈməʊmənt|lahza, payt|момент|a very short time
+monetise|v|ˈmʌnɪtaɪz|pulga aylantirmoq|монетизировать|to earn money from
+money|n|ˈmʌni|pul|деньги|coins and notes used to buy things
+mood|n|muːd|kayfiyat|настроение|how you feel
+moreover|adv|mɔːrˈəʊvə|bundan tashqari|более того|in addition
+mountain|n|ˈmaʊntən|togʻ|гора|a very high hill
+music|n|ˈmjuːzɪk|musiqa|музыка|sounds arranged in a pleasant way
+nature|n|ˈneɪtʃə|tabiat|природа|plants, animals and the physical world
+Navruz|n|nævˈruːz|Navroʻz|Навруз|the spring New Year holiday
+neatly|adv|ˈniːtli|tartibli, aniq|аккуратно, чётко|in a tidy or exact way
+necessity|n|nəˈsesəti|zaruriyat, ehtiyoj|необходимость|something you need
+neighbourhood|n|ˈneɪbəhʊd|mahalla|район, квартал|an area of a town
+neither|det|ˈnaɪðə|na u, na bu|ни тот, ни другой|not one or the other
+neither ... nor|phr|ˈnaɪðə nɔː|na ... na|ни ... ни|not one and not the other
+nice|adj|naɪs|yoqimli|приятный|pleasant
+nor|conj|nɔː|na (inkor)|ни|and not
+northern|adj|ˈnɔːðən|shimoliy|северный|in the north
+notification|n|ˌnəʊtɪfɪˈkeɪʃn|bildirishnoma|уведомление|a message alerting you on a device
+nuanced|adj|ˈnjuːɑːnst|nozik farqli|нюансированный|showing small differences
+number|n|ˈnʌmbə|raqam, son|число, цифра|a word or symbol for an amount
+observatory|n|əbˈzɜːvətri|rasadxona|обсерватория|a building for watching stars
+off|adv|ɒf|oʻchiq|выключено|not working
+turn off|phr|tɜːn ˈɒf|oʻchirmoq|выключать|to stop a machine or light
+online|adv|ˌɒnˈlaɪn|onlayn, internetda|онлайн, в интернете|on the internet
+onto|prep|ˈɒntə|ustiga|на|to a position on
+or|conj|ɔː|yoki|или|used to give a choice
+organise|v|ˈɔːɡənaɪz|tashkil qilmoq|организовывать|to plan and arrange
+other|det|ˈʌðə|boshqa|другой|different; additional
+otherwise|adv|ˈʌðəwaɪz|aks holda; boshqacha|иначе, в противном случае|if not; in a different way
+out|adv|aʊt|tashqariga|наружу, вне|away from inside
+go out|phr|ɡəʊ ˈaʊt|tashqariga chiqmoq|выходить|to leave home
+outdoor|adj|ˈaʊtdɔː|ochiq havodagi|на открытом воздухе|happening outside
+own|adj|əʊn|oʻz|собственный|belonging to you
+pair|n|peə|juft|пара|two things together
+parent|n|ˈpeərənt|ota-ona|родитель|a mother or father
+park|n|pɑːk|bogʻ, park|парк|a public garden
+participant|n|pɑːˈtɪsɪpənt|ishtirokchi|участник|a person who takes part
+particular|adj|pəˈtɪkjələ|muayyan, alohida|определённый, особый|specific
+passive|adj|ˈpæsɪv|sust, passiv|пассивный|not active
+password|n|ˈpɑːswɜːd|parol|пароль|a secret word for access
+patient|adj|ˈpeɪʃnt|sabrli|терпеливый|able to wait calmly
+patronage|n|ˈpætrənɪdʒ|homiylik|покровительство|support from a rich or powerful person
+pattern|n|ˈpætn|qonuniyat, naqsh|закономерность, узор|a regular way something happens
+perceive|v|pəˈsiːv|idrok etmoq|воспринимать|to notice or understand
+persistently|adv|pəˈsɪstəntli|uzluksiz, doimiy|постоянно, упорно|continuing for a long time
+personal|adj|ˈpɜːsənl|shaxsiy|личный|belonging to one person
+persuader|n|pəˈsweɪdə|ishontiruvchi|убеждающий|a person who persuades
+persuasion|n|pəˈsweɪʒn|ishontirish|убеждение|the act of persuading
+pharmacy|n|ˈfɑːməsi|dorixona|аптека|a shop selling medicines
+phone|n|fəʊn|telefon|телефон|a device for calling people
+physical|adj|ˈfɪzɪkl|jismoniy|физический|connected with the body
+pizza|n|ˈpiːtsə|pitsa|пицца|a flat bread with cheese and tomato
+planet|n|ˈplænɪt|sayyora|планета|a large body moving around a star
+planner|n|ˈplænə|rejalashtiruvchi|планировщик|a person who plans
+urban planner|phr|ˌɜːbən ˈplænə|shaharsozlik mutaxassisi|градостроитель|a person who plans cities
+plant|v|plɑːnt|ekmoq|сажать|to put plants in the ground
+plastic|n|ˈplæstɪk|plastik|пластик|a light artificial material
+platform|n|ˈplætfɔːm|platforma|платформа|a website or system for services
+Plato|n|ˈpleɪtəʊ|Aflotun (Platon)|Платон|an ancient Greek philosopher
+plausible|adj|ˈplɔːzəbl|ishonarli, asosli|правдоподобный|seeming reasonable
+poem|n|ˈpəʊɪm|sheʼr|стихотворение|a piece of writing in verse
+poignant|adj|ˈpɔɪnjənt|taʼsirli, achchiq|трогательный, щемящий|causing sadness
+policy|n|ˈpɒləsi|siyosat|политика|a plan of action of a government
+political|adj|pəˈlɪtɪkl|siyosiy|политический|connected with politics
+pollution|n|pəˈluːʃn|ifloslanish|загрязнение|dirty or harmful substances in nature
+pomegranate|n|ˈpɒmɪɡrænɪt|anor|гранат|a round fruit with many red seeds
+popular|adj|ˈpɒpjələ|mashhur, ommabop|популярный|liked by many people
+portray|v|pɔːˈtreɪ|tasvirlamoq|изображать|to describe or show
+positive|adj|ˈpɒzətɪv|ijobiy|позитивный|good; hopeful
+possible|adj|ˈpɒsəbl|mumkin|возможный|able to happen
+post|v|pəʊst|joylamoq (internetga)|публиковать|to put on a website
+post office|phr|ˈpəʊst ɒfɪs|pochta boʻlimi|почтовое отделение|a place to send letters
+pot|n|pɒt|qozon|кастрюля, котёл|a deep round container for cooking
+powerful|adj|ˈpaʊəfl|kuchli|мощный, сильный|having great power
+precisely|adv|prɪˈsaɪsli|aynan|именно, точно|exactly
+precision|n|prɪˈsɪʒn|aniqlik|точность|exactness
+prefer|v|prɪˈfɜː|afzal koʻrmoq|предпочитать|to like one thing more than another
+prejudice|n|ˈpredʒudɪs|xurofot, gʻarazli fikr|предрассудок|an unfair opinion
+preparation|n|ˌprepəˈreɪʃn|tayyorgarlik|подготовка|getting ready
+prescription|n|prɪˈskrɪpʃn|retsept|рецепт (врача)|a doctor's note for medicine
+presentation|n|ˌpreznˈteɪʃn|taqdimot|подача, презентация|the way something is shown
+pressure|n|ˈpreʃə|bosim|давление|force; stress
+prevail|v|prɪˈveɪl|ustun kelmoq|одерживать верх|to win
+price|n|praɪs|narx|цена|the money needed to buy something
+privacy|n|ˈprɪvəsi|shaxsiy daxlsizlik, maxfiylik|конфиденциальность|freedom from others watching you
+privilege|v|ˈprɪvəlɪdʒ|ustun qoʻymoq|отдавать предпочтение|to treat as more important
+produce|v|prəˈdjuːs|ishlab chiqarmoq|производить|to make
+profession|n|prəˈfeʃn|kasb|профессия|a job needing special training
+programmer|n|ˈprəʊɡræmə|dasturchi|программист|a person who writes computer programs
+property|n|ˈprɒpəti|koʻchmas mulk, mulk|недвижимость, собственность|buildings and land
+proponent|n|prəˈpəʊnənt|tarafdor|сторонник|a person who supports an idea
+protect|v|prəˈtekt|himoya qilmoq|защищать|to keep safe
+provoke|v|prəˈvəʊk|qoʻzgʻatmoq|провоцировать|to cause a reaction
+psychological|adj|ˌsaɪkəˈlɒdʒɪkl|psixologik|психологический|connected with the mind
+psychological safety|phr|ˌsaɪkəlɒdʒɪkl ˈseɪfti|psixologik xavfsizlik|психологическая безопасность|feeling safe to speak up in a team
+psychology|n|saɪˈkɒlədʒi|psixologiya|психология|the study of the mind
+qualification|n|ˌkwɒlɪfɪˈkeɪʃn|malaka|квалификация|an official skill or diploma
+rain|v|reɪn|yomgʻir yogʻmoq|идти (о дожде)|when water falls from clouds
+rapidly|adv|ˈræpɪdli|tez|быстро|quickly
+reach|v|riːtʃ|yetib bormoq|достигать|to arrive at
+reaction|n|riˈækʃn|munosabat, reaksiya|реакция|a response
+real|adj|rɪəl|haqiqiy|настоящий|actually existing
+realise|v|ˈrɪəlaɪz|anglamoq, tushunib yetmoq|осознавать|to understand suddenly
+reasonably|adv|ˈriːznəbli|ancha, yetarlicha|достаточно, довольно|fairly
+reasoned|adj|ˈriːznd|asoslangan|обоснованный|based on reasons
+recall|v|rɪˈkɔːl|eslamoq|вспоминать|to remember
+recent|adj|ˈriːsnt|yaqinda boʻlgan|недавний|happening a short time ago
+recipe|n|ˈresəpi|retsept (taom)|рецепт (блюда)|instructions for cooking
+recognise|v|ˈrekəɡnaɪz|tanimoq, anglamoq|узнавать, распознавать|to know again; to identify
+recollection|n|ˌrekəˈlekʃn|xotira, eslash|воспоминание|a memory
+reconstruction|n|ˌriːkənˈstrʌkʃn|qayta tiklash|реконструкция|building again
+recording|n|rɪˈkɔːdɪŋ|yozuv|запись|sound or pictures stored
+recover|v|rɪˈkʌvə|tiklanmoq|восстанавливаться|to get better
+recycling|n|ˌriːˈsaɪklɪŋ|qayta ishlash|переработка|using waste again
+rediscover|v|ˌriːdɪˈskʌvə|qayta kashf qilmoq|заново открывать|to find again
+reduce|v|rɪˈdjuːs|kamaytirmoq|уменьшать, сокращать|to make smaller
+reflect|v|rɪˈflekt|aks ettirmoq|отражать|to show
+regard|v|rɪˈɡɑːd|deb hisoblamoq|рассматривать, считать|to think of in a particular way
+regulate|v|ˈreɡjuleɪt|tartibga solmoq|регулировать|to control by rules
+relative|n|ˈrelətɪv|qarindosh|родственник|a member of your family
+relaxing|adj|rɪˈlæksɪŋ|tinchlantiruvchi|расслабляющий|making you calm
+release|n|rɪˈliːs|ajralib chiqish|выброс, высвобождение|letting something out
+remember|v|rɪˈmembə|eslamoq, yodda tutmoq|помнить|to keep in your mind
+reminder|n|rɪˈmaɪndə|eslatma|напоминание|something that makes you remember
+renewed|adj|rɪˈnjuːd|yangilangan|возобновлённый|new again
+rendering|n|ˈrendərɪŋ|talqin, tarjima|передача, перевод|a version of something
+repair|v|rɪˈpeə|taʼmirlamoq|ремонтировать|to fix
+replay|v|ˌriːˈpleɪ|qayta ijro etmoq|воспроизводить снова|to play again
+resident|n|ˈrezɪdənt|aholi, yashovchi|житель|a person who lives in a place
+resolve|v|rɪˈzɒlv|hal qilmoq|решать|to find a solution
+resource|n|rɪˈsɔːs|resurs, boylik|ресурс|something useful such as water or oil
+respond|v|rɪˈspɒnd|javob bermoq|реагировать, отвечать|to react
+response|n|rɪˈspɒns|javob, reaksiya|реакция, ответ|a reaction
+responsibility|n|rɪˌspɒnsəˈbɪləti|masʼuliyat|ответственность|a duty
+responsible|adj|rɪˈspɒnsəbl|masʼul|ответственный|having the duty to deal with something
+retreat|v|rɪˈtriːt|chekinmoq|отступать|to move back
+reusable|adj|ˌriːˈjuːzəbl|qayta foydalaniladigan|многоразовый|able to be used again
+revitalise|v|ˌriːˈvaɪtəlaɪz|jonlantirmoq|оживлять|to give new life
+rhetoric|n|ˈretərɪk|ritorika, notiqlik sanʼati|риторика|the art of persuasive speech
+rhetorical|adj|rɪˈtɒrɪkl|ritorik|риторический|connected with rhetoric
+rhythm|n|ˈrɪðəm|ritm|ритм|a regular pattern of sounds
+rice|n|raɪs|guruch|рис|small white grains used as food
+risk|n|rɪsk|xavf|риск|the possibility of something bad
+river|n|ˈrɪvə|daryo|река|a natural flow of water
+robust|adj|rəʊˈbʌst|mustahkam, ishonchli|надёжный, убедительный|strong and reliable
+room|n|ruːm|xona|комната|a part of a building
+root|n|ruːt|ildiz|корень|the origin; the underground part of a plant
+ruin|n|ˈruːɪn|vayrona|руины|a destroyed building
+rule|n|ruːl|qoida|правило|an instruction about what is allowed
+ruler|n|ˈruːlə|hukmdor|правитель|a person who rules a country
+safe|adj|seɪf|xavfsiz|безопасный|not in danger
+safety|n|ˈseɪfti|xavfsizlik|безопасность|being safe
+salt|n|sɔːlt|tuz|соль|a white substance for flavouring food
+saturated|adj|ˈsætʃəreɪtɪd|toʻyingan|перенасыщенный|completely full
+save|v|seɪv|tejamoq; saqlamoq|экономить; сохранять|to use less; to keep
+scale|n|skeɪl|miqyos|масштаб|size
+scarce|adj|skeəs|kamyob|дефицитный, редкий|not enough; rare
+scholar|n|ˈskɒlə|olim|учёный|a person who studies a subject
+science|n|ˈsaɪəns|fan, ilm|наука|knowledge from studying the world
+scientific|adj|ˌsaɪənˈtɪfɪk|ilmiy|научный|connected with science
+scroll|v|skrəʊl|varaqlamoq (ekranda)|прокручивать|to move text on a screen
+sea|n|siː|dengiz|море|a large area of salt water
+seabed|n|ˈsiːbed|dengiz tubi|морское дно|the floor of the sea
+season|n|ˈsiːzn|fasl|время года|one of four parts of the year
+secure|v|sɪˈkjʊə|mustahkamlamoq, taʼminlamoq|обеспечивать, укреплять|to make certain or safe
+send|v|send|yubormoq|отправлять|to make something go somewhere
+series|n|ˈsɪəriːz|turkum, qator|серия|several things of the same kind
+serious|adj|ˈsɪəriəs|jiddiy|серьёзный|important; bad
+service|n|ˈsɜːvɪs|xizmat|услуга, сервис|work done for others
+settle|v|ˈsetl|hal qilmoq; joylashmoq|улаживать; поселяться|to end a disagreement; to start living
+share|v|ʃeə|baham koʻrmoq|делиться|to give part to others
+sharpen|v|ˈʃɑːpən|oʻtkirlashtirmoq|обострять|to make sharper
+shore|n|ʃɔː|qirgʻoq|берег|the land at the edge of the sea
+show|v|ʃəʊ|koʻrsatmoq|показывать|to let someone see
+shrub|n|ʃrʌb|buta|кустарник|a small bush
+shrink|v|ʃrɪŋk|qisqarmoq, kichraymoq|сокращаться, уменьшаться|to become smaller
+significant|adj|sɪɡˈnɪfɪkənt|muhim, sezilarli|значительный|important; large
+simply|adv|ˈsɪmpli|shunchaki|просто|just; only
+since|prep|sɪns|beri, -dan buyon|с (какого-то времени)|from a time in the past until now
+sing|v|sɪŋ|kuylamoq|петь|to make music with your voice
+single-handedly|adv|ˌsɪŋɡl ˈhændɪdli|yakka oʻzi|в одиночку|alone, without help
+sister|n|ˈsɪstə|opa, singil|сестра|a female with the same parents
+sit|v|sɪt|oʻtirmoq|сидеть|to rest on a seat
+situation|n|ˌsɪtʃuˈeɪʃn|vaziyat|ситуация|the conditions at a time
+skilful|adj|ˈskɪlfl|mohir|умелый|having skill
+slow|adj|sləʊ|sekin|медленный|not fast
+smash|v|smæʃ|urilib sinmoq, urib sindirmoq|врезаться, разбивать|to hit with great force
+smash into|phr|smæʃ ˈɪntə|kelib urilmoq|врезаться|to crash into
+snow|v|snəʊ|qor yogʻmoq|идти (о снеге)|when snow falls
+snowman|n|ˈsnəʊmæn|qorbobo (qordan odam)|снеговик|a figure made of snow
+so-called|adj|ˌsəʊ ˈkɔːld|goʻyoki, deb ataladigan|так называемый|named like this
+social|adj|ˈsəʊʃl|ijtimoiy|социальный|connected with society
+soil|n|sɔɪl|tuproq|почва|the top layer of the earth
+sometimes|adv|ˈsʌmtaɪmz|baʼzan|иногда|occasionally
+song|n|sɒŋ|qoʻshiq|песня|music with words
+Sophist|n|ˈsɒfɪst|sofist|софист|an ancient Greek teacher of rhetoric
+sore|adj|sɔː|ogʻriydigan|больной, воспалённый|painful
+sore throat|phr|ˌsɔː ˈθrəʊt|tomoq ogʻrigʻi|больное горло|pain in the throat
+soup|n|suːp|shoʻrva|суп|a liquid food
+spam|n|spæm|spam, keraksiz xatlar|спам|unwanted emails
+speed|n|spiːd|tezlik|скорость|how fast something moves
+spring|n|sprɪŋ|bahor|весна|the season after winter
+sprouted|adj|ˈspraʊtɪd|undirilgan|пророщенный|with new shoots growing
+stabilise|v|ˈsteɪbəlaɪz|barqarorlashtirmoq|стабилизировать|to make steady
+star|n|stɑː|yulduz|звезда|a bright point in the night sky
+stay|v|steɪ|qolmoq|оставаться|to remain
+step|n|step|qadam|шаг|one movement of the foot; one action
+stir|v|stɜː|aralashtirmoq (qoshiq bilan)|помешивать|to move a spoon round in liquid
+story|n|ˈstɔːri|hikoya|история, рассказ|a description of events
+storm|n|stɔːm|boʻron|буря|very bad weather with strong wind
+straightforward|adj|ˌstreɪtˈfɔːwəd|oddiy, sodda|простой, понятный|easy to understand
+strategy|n|ˈstrætədʒi|strategiya|стратегия|a plan to achieve something
+street|n|striːt|koʻcha|улица|a road in a town
+strength|n|streŋθ|kuchli tomon|сильная сторона|a good quality
+stress|n|stres|stress, zoʻriqish|стресс|worry caused by difficulties
+struggle|v|ˈstrʌɡl|qiynalmoq|с трудом справляться|to find something difficult
+Sultani|n|sʊlˈtɑːni|Sultoniy|Султани|part of the name Zij-i Sultani
+sumalak|n|sʊməˈlæk|sumalak|сумаляк|a sweet Navruz dish made from sprouted wheat
+Sunday|n|ˈsʌndeɪ|yakshanba|воскресенье|the day after Saturday
+survive|v|səˈvaɪv|omon qolmoq, saqlanib qolmoq|выживать, сохраняться|to continue to exist
+suspicion|n|səˈspɪʃn|shubha|подозрение|a feeling that something is wrong
+sustained|adj|səˈsteɪnd|uzoq davomli|продолжительный|continuing for a long time
+swim|n|swɪm|suzish|заплыв, плавание|a period of swimming
+symbol|n|ˈsɪmbl|belgi|символ|a sign
+Syr Darya|phr|ˌsɪə ˈdɑːrjə|Sirdaryo|Сырдарья|a major river in Central Asia
+talk|v|tɔːk|gaplashmoq|разговаривать|to speak with someone
+tall|adj|tɔːl|baland, novcha|высокий|of great height
+target|adj|ˈtɑːɡɪt|maqsadli|целевой|aimed at
+target language|phr|ˈtɑːɡɪt ˈlæŋɡwɪdʒ|tarjima qilinayotgan til|язык перевода|the language you translate into
+targeted|adj|ˈtɑːɡɪtɪd|maqsadli, yoʻnaltirilgan|таргетированный|aimed at particular people
+Tashkent|n|tæʃˈkent|Toshkent|Ташкент|the capital of Uzbekistan
+technical|adj|ˈteknɪkl|texnik|технический|connected with technology
+technique|n|tekˈniːk|usul, texnika|техника, приём|a way of doing something
+tell|v|tel|aytmoq, soʻzlab bermoq|рассказывать, говорить|to give information to someone
+temperature|n|ˈtemprətʃə|harorat; isitma|температура|how hot or cold something is
+tend|v|tend|moyil boʻlmoq|иметь тенденцию|to usually do something
+tennis|n|ˈtenɪs|tennis|теннис|a game with rackets and a ball
+terrible|adj|ˈterəbl|dahshatli|ужасный|very bad
+test|v|test|sinovdan oʻtkazmoq|проверять, тестировать|to check how well something works
+testimony|n|ˈtestɪməni|guvohlik|показания|a statement in court
+thanks to|phr|ˈθæŋks tə|... tufayli|благодаря|because of
+themselves|pron|ðəmˈselvz|oʻzlari|сами, себя|they themselves
+therefore|adv|ˈðeəfɔː|shuning uchun|поэтому|for that reason
+thirty|num|ˈθɜːti|oʻttiz|тридцать|the number 30
+thoroughly|adv|ˈθʌrəli|puxta, toʻliq|тщательно|completely and carefully
+threat|n|θret|tahdid|угроза|a danger
+throat|n|θrəʊt|tomoq|горло|the inside of the neck
+throne|n|θrəʊn|taxt|трон|the seat or position of a king
+throughout|prep|θruːˈaʊt|davomida, butun|на протяжении, повсюду|during the whole time
+Timur|n|tɪˈmʊə|Amir Temur|Тимур (Тамерлан)|a 14th-century ruler of Central Asia
+tired|adj|ˈtaɪəd|charchagan|усталый|needing rest
+together|adv|təˈɡeðə|birga|вместе|with each other
+tool|n|tuːl|vosita, asbob|инструмент|something used to do a job
+topic|n|ˈtɒpɪk|mavzu|тема|a subject
+town|n|taʊn|shaharcha|город, городок|a place smaller than a city
+tradition|n|trəˈdɪʃn|anʼana|традиция|a custom passed down over time
+traffic|n|ˈtræfɪk|transport harakati, tirbandlik|движение, пробки|vehicles on the road
+trait|n|treɪt|xislat|черта|a quality of a person
+translate|v|trænzˈleɪt|tarjima qilmoq|переводить|to change words into another language
+translation|n|trænzˈleɪʃn|tarjima|перевод|text changed into another language
+translator|n|trænzˈleɪtə|tarjimon|переводчик|a person who translates
+transport|n|ˈtrænspɔːt|transport|транспорт|vehicles for travel
+public transport|phr|ˌpʌblɪk ˈtrænspɔːt|jamoat transporti|общественный транспорт|buses, trains, metro
+tree|n|triː|daraxt|дерево|a tall plant with a trunk
+truth|n|truːθ|haqiqat|правда, истина|what is true
+turn|v|tɜːn|burmoq; bogʻliq boʻlmoq|поворачивать; зависеть|to change direction; to depend on (turn on)
+take turns|phr|teɪk ˈtɜːnz|navbatma-navbat qilmoq|делать по очереди|to do something one after another
+twenty|num|ˈtwenti|yigirma|двадцать|the number 20
+ultimately|adv|ˈʌltɪmətli|oxir-oqibat|в конечном счёте|finally; basically
+Ulugh Beg|phr|ˌʊlʊɡ ˈbeɡ|Mirzo Ulugʻbek|Улугбек|a 15th-century ruler and astronomer of Samarkand
+unaided|adj|ʌnˈeɪdɪd|yordamsiz|без помощи|without help
+uncertainty|n|ʌnˈsɜːtnti|noaniqlik|неопределённость|not being sure
+under|prep|ˈʌndə|ostida|под|below
+under control|phr|ˌʌndə kənˈtrəʊl|nazorat ostida|под контролем|being controlled
+UNESCO|n|juːˈneskəʊ|YUNESKO|ЮНЕСКО|the UN organisation for education, science and culture
+university|n|ˌjuːnɪˈvɜːsəti|universitet|университет|a place for higher education
+unprecedented|adj|ʌnˈpresɪdentɪd|misli koʻrilmagan|беспрецедентный|never happened before
+unsurpassed|adj|ˌʌnsəˈpɑːst|tengsiz|непревзойдённый|better than all others
+unsustainable|adj|ˌʌnsəˈsteɪnəbl|uzoq davom ettirib boʻlmaydigan|неустойчивый, непосильный|not able to continue
+urban|adj|ˈɜːbən|shahar(ga oid)|городской|connected with towns
+urgency|n|ˈɜːdʒənsi|shoshilinchlik, dolzarblik|срочность, актуальность|great importance needing quick action
+urgently|adv|ˈɜːdʒəntli|shoshilinch|срочно|very quickly
+user|n|ˈjuːzə|foydalanuvchi|пользователь|a person who uses something
+used to|phr|ˈjuːst tə|-ar edi (oʻtmishdagi odat)|раньше (делал)|did regularly in the past
+Uzbekistan|n|ʊzˌbekɪˈstɑːn|Oʻzbekiston|Узбекистан|a country in Central Asia
+value|n|ˈvæljuː|qadriyat; qiymat|ценность; значение|a belief about what is important; worth
+vary|v|ˈveəri|farq qilmoq|различаться|to be different
+vehicle|n|ˈviːəkl|transport vositasi|транспортное средство|a car, bus etc.
+verb|n|vɜːb|feʼl|глагол|a word for an action
+victim|n|ˈvɪktɪm|qurbon|жертва|a person harmed by something
+village|n|ˈvɪlɪdʒ|qishloq|деревня|a small group of houses in the country
+villager|n|ˈvɪlɪdʒə|qishloq aholisi|сельский житель|a person who lives in a village
+voice|v|vɔɪs|bildirmoq (fikr)|высказывать|to express
+voice|n|vɔɪs|ovoz|голос|the sound you make when speaking
+vulnerability|n|ˌvʌlnərəˈbɪləti|zaiflik|уязвимость|a weakness
+warn|v|wɔːn|ogohlantirmoq|предупреждать|to tell about a danger
+warning|n|ˈwɔːnɪŋ|ogohlantirish|предупреждение|a statement about danger
+water|n|ˈwɔːtə|suv|вода|the clear liquid we drink
+weaken|v|ˈwiːkən|zaiflashtirmoq|ослаблять|to make weaker
+weak|adj|wiːk|zaif|слабый|not strong
+weather|n|ˈweðə|ob-havo|погода|rain, sun, wind etc.
+weekend|n|ˌwiːkˈend|dam olish kunlari|выходные|Saturday and Sunday
+weight|n|weɪt|vazn, ogʻirlik|вес|how heavy something is
+carry weight|phr|ˌkæri ˈweɪt|ogʻirlik qilmoq, muhim boʻlmoq|иметь вес|to be important
+welcoming|adj|ˈwelkəmɪŋ|mehmondoʻst|гостеприимный|friendly to visitors
+well|adv|wel|yaxshi|хорошо|in a good way
+wheat|n|wiːt|bugʻdoy|пшеница|a plant used to make flour
+whether|conj|ˈweðə|-mi (yoʻqmi)|ли|used for a choice between possibilities
+wide|adj|waɪd|keng|широкий|large from side to side
+widespread|adj|ˈwaɪdspred|keng tarqalgan|широко распространённый|existing in many places
+winter|n|ˈwɪntə|qish|зима|the coldest season
+woman|n|ˈwʊmən|ayol|женщина|an adult female
+wonderful|adj|ˈwʌndəfl|ajoyib|чудесный|very good
+workload|n|ˈwɜːkləʊd|ish hajmi|рабочая нагрузка|the amount of work to do
+world|n|wɜːld|dunyo|мир|the earth and all people
+worth|adj|wɜːθ|arziydi|стоящий|good enough to do
+be worth|phr|bi ˈwɜːθ|arzimoq|стоить|to be good enough to do
+look after|phr|lʊk ˈɑːftə|gʻamxoʻrlik qilmoq|заботиться|to take care of
+yesterday|adv|ˈjestədeɪ|kecha|вчера|on the day before today
+young|adj|jʌŋ|yosh|молодой|not old
+Zij-i Sultani|phr|ˈzɪdʒ i sʊlˈtɑːni|Ziji Sultoniy|Зидж-и Султани|Ulugh Beg's star catalogue
+take care of|phr|teɪk ˈkeər əv|gʻamxoʻrlik qilmoq|заботиться о|to look after
+wake up|phr|weɪk ˈʌp|uygʻonmoq|просыпаться|to stop sleeping
+stay at home|phr|steɪ ət ˈhəʊm|uyda qolmoq|оставаться дома|to not go out
+feel better|phr|fiːl ˈbetə|oʻzini yaxshi his qilmoq|чувствовать себя лучше|to be less ill
+fifteen-minute city|phr|fɪfˌtiːn ˌmɪnɪt ˈsɪti|15 daqiqalik shahar|город 15 минут|a city where daily needs are within a 15-minute walk or ride
+fifteenth|adj|ˌfɪfˈtiːnθ|oʻn beshinchi|пятнадцатый|number 15 in a series
+manipulation|n|məˌnɪpjuˈleɪʃn|manipulyatsiya, aldab boshqarish|манипуляция|controlling someone unfairly
+wake|v|weɪk|uygʻonmoq|просыпаться|to stop sleeping
+Amu|n|ˈæmuː|Amu(daryo)|Аму(дарья)|part of the river name Amu Darya
+Darya|n|ˈdɑːrjə|daryo|дарья (река)|"river"; part of river names
+Syr|n|sɪə|Sir(daryo)|Сыр(дарья)|part of the river name Syr Darya
+Aral|n|ˈærəl|Orol|Арал|as in the Aral Sea
+Ulugh|n|ˈʊlʊɡ|Ulugʻ(bek)|Улуг(бек)|part of the name Ulugh Beg
+Zij-i|n|ˈzɪdʒ i|Ziji|Зидж|"astronomical tables"; part of Zij-i Sultani
+thanks|n|θæŋks|rahmat, minnatdorchilik|спасибо, благодарность|words that show you are grateful
+fifteen-minute|adj|fɪfˌtiːn ˈmɪnɪt|oʻn besh daqiqalik|пятнадцатиминутный|lasting or reachable in 15 minutes

@@ -1,0 +1,439 @@
+[
+ {
+  "test": "4.1 prepare tarjimasi koʻrsatiladi",
+  "ok": true,
+  "detail": [
+   "prepare",
+   "feʼl",
+   "/prɪˈpeə/",
+   "Iborani kengaytirish:"
+  ]
+ },
+ {
+  "test": "4.1 activities → activity (lemma) va tarjima",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-03 Kontekst asl jumla bilan saqlanadi",
+  "ok": true,
+  "detail": [
+   {
+    "l": "prepare",
+    "s": "I prepare for my daily activities.",
+    "st": "new",
+    "due": "2026-12-13"
+   },
+   {
+    "l": "activity",
+    "s": "I prepare for my daily activities.",
+    "st": "new",
+    "due": "2026-12-13"
+   }
+  ]
+ },
+ {
+  "test": "2.3 Dublikat yaratilmaydi",
+  "ok": true,
+  "detail": "Lugʻatda bor"
+ },
+ {
+  "test": "Q-03 Qayta ochilganda belgi qoladi (sariq=notanish)",
+  "ok": true,
+  "detail": [
+   "w s-new",
+   "w s-new"
+  ]
+ },
+ {
+  "test": "2.2 Ibora tavsiyasi (get up)",
+  "ok": true,
+  "detail": "get up"
+ },
+ {
+  "test": "2.2 Ibora tanlanadi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "2.2 Shift bilan ibora tanlash",
+  "ok": true,
+  "detail": "bus stop"
+ },
+ {
+  "test": "4.2 Klaviatura bilan soʻz va ibora tanlash (strelka, Enter, Shift)",
+  "ok": true,
+  "detail": "the / the evening"
+ },
+ {
+  "test": "4.1 Avval kartochka, keyin kontekst mashqi",
+  "ok": true,
+  "detail": [
+   "KARTOCHKA",
+   "KARTOCHKA",
+   "KARTOCHKA",
+   "KONTEKST MASHQI",
+   "KONTEKST MASHQI",
+   "KONTEKST MASHQI"
+  ]
+ },
+ {
+  "test": "4.1 Natija saqlanadi va sana hisoblanadi (Yaxshi → +1 kun)",
+  "ok": true,
+  "detail": [
+   {
+    "l": "prepare",
+    "st": "learning",
+    "stage": 0,
+    "due": "2026-12-14",
+    "prod": true
+   },
+   {
+    "l": "activity",
+    "st": "learning",
+    "stage": 0,
+    "due": "2026-12-14",
+    "prod": true
+   },
+   {
+    "l": "get up",
+    "st": "learning",
+    "stage": 0,
+    "due": "2026-12-14",
+    "prod": true
+   }
+  ]
+ },
+ {
+  "test": "4.1 Matn qayta ochilganda holat saqlanadi (koʻk=oʻrganilmoqda)",
+  "ok": true,
+  "detail": [
+   "w s-learning"
+  ]
+ },
+ {
+  "test": "Konsolda xato yoʻq (stsenariy)",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "Kontent: 36 matn, har darajada 6 ta, 9 mavzu",
+  "ok": true,
+  "detail": {
+   "A1": 6,
+   "A2": 6,
+   "B1": 6,
+   "B2": 6,
+   "C1": 6,
+   "C2": 6
+  }
+ },
+ {
+  "test": "Kontent: lugʻat 2000+ maʼno",
+  "ok": true,
+  "detail": "2312 maʼno, 2273 soʻz/ibora"
+ },
+ {
+  "test": "Kontent: oʻrnatilgan matnlardagi barcha soʻzlar lugʻatda",
+  "ok": true,
+  "detail": "3950 token, topilmagan: []"
+ },
+ {
+  "test": "Bosh sahifa: Kun soʻzi lugʻatga qoʻshiladi",
+  "ok": true,
+  "detail": "skirt"
+ },
+ {
+  "test": "Urgʻuli harfli soʻz (café) bitta token va tarjimasi bor",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Android: talaffuz telefonning TTS orqali",
+  "ok": true,
+  "detail": [
+   [
+    "speak",
+    "breakfast"
+   ],
+   [
+    "save",
+    "english-ai-pro-backup-2026-12-13.json",
+    "application/json",
+    1363
+   ]
+  ]
+ },
+ {
+  "test": "Android: eksport tizimning \"Saqlash\" oynasi orqali",
+  "ok": true,
+  "detail": [
+   [
+    "save",
+    "english-ai-pro-backup-2026-12-13.json",
+    "application/json",
+    1363
+   ]
+  ]
+ },
+ {
+  "test": "Android: ilova ichida Service Worker roʻyxatdan oʻtmaydi",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "test": "Q-04 newDueToday",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 goodNew",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 good2",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 hardKeeps",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 easySkips",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 max60",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 againTo1",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 easyNew",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 mastery",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 lapseBack",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 needsProductive",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 Muddati kelgan karta roʻyxatda chiqadi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-04 “Bilmayman” joriy mashqda qaytariladi",
+  "ok": true,
+  "detail": "1->2"
+ },
+ {
+  "test": "Q-02 TXT import va apostrofli soʻzlar bitta token",
+  "ok": true,
+  "detail": "hammasi topildi"
+ },
+ {
+  "test": "Q-02 don't → do (lemma)",
+  "ok": true,
+  "detail": [
+   "don't",
+   "Boshlangʻich shakl: do",
+   "feʼl"
+  ]
+ },
+ {
+  "test": "Q-02 Ibora (look for) topiladi",
+  "ok": true,
+  "detail": [
+   "look for"
+  ]
+ },
+ {
+  "test": "2.2 Topilmagan soʻzga qoʻlda tarjima",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-02 Qoʻlda kiritilgan matn saqlanadi",
+  "ok": true,
+  "detail": [
+   "We'll",
+   "see",
+   "the",
+   "children’s",
+   "garden"
+  ]
+ },
+ {
+  "test": "Q-02 Matnlar qayta yuklashdan keyin saqlanib qoladi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-05 Ilova yopib ochilganda natija yoʻqolmaydi",
+  "ok": true,
+  "detail": "cards=3, reviews=1"
+ },
+ {
+  "test": "5. Zaxira faylida sxema versiyasi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Sozlamalar: maʼlumotlarni oʻchirish",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-05 Zaxira fayli orqali tiklanadi",
+  "ok": true,
+  "detail": {
+   "n": 3,
+   "r": 1,
+   "stage": "-1,-1,0"
+  }
+ },
+ {
+  "test": "5. Dublikatlar birlashtiriladi",
+  "ok": true,
+  "detail": "Kartalar: 3 (yangi 0, birlashtiriladi 3), yangi javoblar: 0, matnlar: 0. Tiklansinmi?"
+ },
+ {
+  "test": "5. Xato import bekor qilinadi (hech narsa oʻzgarmaydi)",
+  "ok": true,
+  "detail": "Maʼlumotlar oʻchirildi\nImport yakunlandi\nImport yakunlandi\nImport bekor qilindi: Karta maʼlumoti notoʻgʻri (3)"
+ },
+ {
+  "test": "5. Notoʻgʻri sxema versiyasi rad etiladi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "2.3 CSV eksport",
+  "ok": true,
+  "detail": "difficult,adj,ˈdɪfɪkəlt,qiyin,трудный,not easy,\"Learning a new language can be d"
+ },
+ {
+  "test": "2.3 CSV import (1 yangi, 3 birlashtirildi)",
+  "ok": true,
+  "detail": "Fayldagi kartalar: 4. Yangi: 1, mavjudlariga birlashtiriladi: 3. Davom etilsinmi?"
+ },
+ {
+  "test": "5. Kontent paketi bilan yangilash (lugʻat va tarix saqlanadi)",
+  "ok": true,
+  "detail": {
+   "t": true,
+   "w": 1,
+   "c": 4,
+   "r": 1
+  }
+ },
+ {
+  "test": "Q-06 Uch tilda interfeys almashadi",
+  "ok": true,
+  "detail": {
+   "ru": "Главная|Тексты|Мой словарь|Тренировка|Статистика|Настройки",
+   "en": "Home|Texts|My dictionary|Practice|Statistics|Settings",
+   "uz": "Bosh sahifa|Matnlar|Mening lugʻatim|Yodlash|Statistika|Sozlamalar"
+  }
+ },
+ {
+  "test": "Q-06 Kartalar va natijalar oʻzgarmaydi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-06 Oʻquv matni asl holida (inglizcha) qoladi",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "Q-07 Telefon/planshet/kompyuterda kesilish yoʻq; pastki/yon navigatsiya",
+  "ok": true,
+  "detail": "4 oʻlcham × 8 ekran"
+ },
+ {
+  "test": "Q-08 10 000+ birlikli bazada qidiruv ≤ 300 ms",
+  "ok": true,
+  "detail": "12312 birlik, eng sekin qidiruv 9.1 ms, indeks 17.2 ms"
+ },
+ {
+  "test": "Q-08 Ishga tushish ≤ 3 s",
+  "ok": true,
+  "detail": "yuklash 106 ms, ilova init 52 ms"
+ },
+ {
+  "test": "Q-08 UI qidiruvi (10 000+ bazada)",
+  "ok": true,
+  "detail": "60 ta natija · 0.1 ms"
+ },
+ {
+  "test": "Q-09 Asosiy oʻquv siklida tashqi tarmoq soʻrovlari yoʻq",
+  "ok": true,
+  "detail": "5 ta soʻrov, hammasi localhost"
+ },
+ {
+  "test": "Q-09 Zararli import kod sifatida bajarilmaydi",
+  "ok": true,
+  "detail": "pwned=None, polluted=None"
+ },
+ {
+  "test": "Q-01 Internet oʻchiq (PWA): matn, tarjima, saqlash, mashq",
+  "ok": true,
+  "detail": {
+   "c": 1,
+   "r": 1,
+   "online": false
+  }
+ },
+ {
+  "test": "Q-01 Mahalliy fayl (internetsiz birinchi ishga tushirish)",
+  "ok": true,
+  "detail": "storage=IndexedDB"
+ },
+ {
+  "test": "3. Barcha 7 mashq turi oxirigacha bajariladi",
+  "ok": true,
+  "detail": [
+   [
+    "flashcard✓",
+    "choice✓",
+    "writing✓",
+    "context✓",
+    "matching✓",
+    "listening✓",
+    "reread✓"
+   ],
+   []
+  ]
+ },
+ {
+  "test": "3. Yozma mashqda xato harflar koʻrsatiladi",
+  "ok": true,
+  "detail": "[\"ok\",\"ok\",\"ok\",\"ok\",\"extra\",\"ok\",\"ok\",\"missing\"]"
+ },
+ {
+  "test": "3. Variantli testda chalgʻituvchilar takrorlanmaydi",
+  "ok": true,
+  "detail": ""
+ }
+]

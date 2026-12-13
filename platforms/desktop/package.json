@@ -1,0 +1,23 @@
+{
+  "name": "english-ai-pro-desktop",
+  "version": "1.0.0",
+  "description": "ENGLISH AI PRO — offline desktop wrapper (Windows, macOS, Linux)",
+  "main": "main.js",
+  "license": "UNLICENSED",
+  "scripts": {
+    "prepare-app": "node -e \"require('fs').cpSync('../../dist','app',{recursive:true})\"",
+    "start": "npm run prepare-app && electron .",
+    "dist:win": "npm run prepare-app && electron-builder --win nsis portable",
+    "dist:mac": "npm run prepare-app && electron-builder --mac dmg",
+    "dist:linux": "npm run prepare-app && electron-builder --linux AppImage"
+  },
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.1.8" },
+  "build": {
+    "appId": "uz.englishaipro.app",
+    "productName": "ENGLISH AI PRO",
+    "files": ["main.js", "app/**"],
+    "win": { "icon": "app/icons/icon-512.png" },
+    "mac": { "icon": "app/icons/icon-512.png", "category": "public.app-category.education" },
+    "linux": { "icon": "app/icons/icon-512.png", "category": "Education" }
+  }
+}

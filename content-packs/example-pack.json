@@ -1,0 +1,23 @@
+{
+  "type": "content-pack",
+  "schemaVersion": 1,
+  "name": "Namuna paketi 1",
+  "texts": [
+    {
+      "id": "pack1-weather",
+      "title": "The weather today",
+      "level": "A1",
+      "topic": "daily",
+      "source": "ENGLISH AI PRO",
+      "license": "CC0 1.0",
+      "body": "Today it is sunny and warm. In the morning it was cloudy, but now the sky is blue.\n\nTomorrow it will rain, so I will take my umbrella."
+    }
+  ],
+  "words": [
+    { "lemma": "sunny", "pos": "adj", "ipa": "ˈsʌni", "uz": "quyoshli", "ru": "солнечный", "en": "with a lot of sunshine" },
+    { "lemma": "cloudy", "pos": "adj", "ipa": "ˈklaʊdi", "uz": "bulutli", "ru": "облачный", "en": "covered with clouds" },
+    { "lemma": "sky", "pos": "n", "ipa": "skaɪ", "uz": "osmon", "ru": "небо", "en": "the space above the earth" },
+    { "lemma": "rain", "pos": "v", "ipa": "reɪn", "uz": "yomgʻir yogʻmoq", "ru": "идти (о дожде)", "en": "when water falls from clouds" },
+    { "lemma": "umbrella", "pos": "n", "ipa": "ʌmˈbrelə", "uz": "soyabon", "ru": "зонт", "en": "a thing you hold over your head in the rain" }
+  ]
+}
